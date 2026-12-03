@@ -20,24 +20,31 @@ Carl-William DJEGUEMA, Étudiant en Génie Logiciel — IAI-Togo
 Fondateur de The Great Corporation (TGC), un écosystème technologique au service de l'humain.
 ```
 
-- 🎮 Je développe principalement **PHANTOM**, un contrôleur virtuel et un écosystème multiplateforme
+- 🎮 Je développe principalement **PHANTOM**, un contrôleur virtuel multiplateforme qui transforme un smartphone en manette de jeu
 - 🏗️ Je construis **The Great Corporation** autour de plusieurs initiatives : PHANTOM, CoopLedger, GreatOS, Great Corpus et Vuna
 - 🥉 **3e place — Hackathon National MIABE 2026** avec CoopLedger
 - 🤖 **Jarvis** est un agent IA intégré à l'écosystème **GreatOS**
 - 🎯 Philosophie : concevoir des technologies utiles, accessibles et porteuses de sens
 - 🌱 En apprentissage continu — systèmes, IA appliquée, blockchain et développement multiplateforme
-- 💬 Discutez avec moi de **finance décentralisée, contrôleurs virtuels, OS intelligents et entrepreneuriat tech en Afrique**
+- 💬 Discutez avec moi de **finance décentralisée, contrôleurs virtuels et entrepreneuriat tech en Afrique**
 
 ---
 
-### 🧩 Projet phare
+### 🎮 Projet phare — PHANTOM
 
-**🎮 PHANTOM** — système de contrôleur virtuel et écosystème multiplateforme développé par The Great Corporation.  
-📌 [Voir le dépôt](https://github.com/The-Great-Corporation/PHANTOM-by-The-Great-Corporation)
+**PHANTOM** transforme un smartphone Android en contrôleur de jeu virtuel. L'application mobile communique avec un serveur Windows pour faire reconnaître le téléphone comme une manette virtuelle sur PC. Le mode Bluetooth HID permet aussi une connexion directe aux appareils compatibles, sans serveur PC.
+
+- **Deux modes de jeu :** connexion au serveur Windows pour jouer sur PC, ou mode Bluetooth autonome pour les appareils compatibles
+- **Connexion flexible :** Wi-Fi, USB ou Bluetooth selon le mode utilisé
+- **Contrôle personnalisable :** dispositions et thèmes inspirés des manettes Xbox, PlayStation et Nintendo, avec réglage de la sensibilité et des zones mortes
+- **Commandes tactiles pensées pour le jeu :** gestion multi-touch indépendante, sticks flottants ou fixes et réglages rapides en cours de partie
+- **Stack du projet :** Kotlin pour l'application Android, Python pour le serveur Windows, avec PowerShell et scripts Batch pour l'installation et le lancement
+
+📦 [Explorer le dépôt PHANTOM](https://github.com/The-Great-Corporation/PHANTOM-by-The-Great-Corporation) · 🌐 [Découvrir mes projets sur mon portfolio](https://carlwilliamdgm.github.io/portfolio/)
 
 **Autres projets :**
 
-- 🟢 **CoopLedger** — gouvernance financière blockchain pour les coopératives agricoles togolaises
+- 🟢 **CoopLedger** — gouvernance financière pour les coopératives agricoles togolaises, projet récompensé au Hackathon National MIABE 2026
 - 🤖 **GreatOS** — environnement logiciel intelligent en développement ; Jarvis en est un agent IA local
 - 📚 **Great Corpus** — connaissances, données et ressources structurées
 - 💎 **Vuna** — création de valeur économique par la technologie
@@ -62,11 +69,8 @@ Fondateur de The Great Corporation (TGC), un écosystème technologique au servi
 
 ### 📁 Dépôts sélectionnés
 
-**💠 CoopLedger** — plateforme blockchain de gouvernance financière pour les coopératives agricoles togolaises  
+**💠 CoopLedger** — plateforme de gouvernance financière pour les coopératives agricoles togolaises  
 📌 [Voir le dépôt](https://github.com/carlwilliamdgm/CoopLedger)
-
-**💻 Portfolio** — présentation de mon parcours, de mes projets et de mon univers technologique  
-📌 [Voir le dépôt](https://github.com/carlwilliamdgm/portfolio)
 
 **⚙️ Installation** — scripts d'installation et d'automatisation en PowerShell  
 📌 [Voir le dépôt](https://github.com/carlwilliamdgm/Installation)
@@ -89,7 +93,7 @@ Fondateur de The Great Corporation (TGC), un écosystème technologique au servi
 
 ### 🌟 Me contacter
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://carlwilliamdgm.github.io/portfolio/) 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://carlwilliamdgm.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carl-william-djeguema-6132a1380)
 [![X](https://img.shields.io/badge/X-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/CarlDjeguema)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlwilliamdgm@gmail.com)
