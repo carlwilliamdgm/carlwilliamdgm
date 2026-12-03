@@ -1,73 +1,124 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0b0f17,50:0b0f17,100:00E5FF&height=200&section=header&text=Carl-William%20DJEGUEMA&fontSize=50&fontColor=ffffff&animation=fadeIn)
+![TGC Banner](https://capsule-render.vercel.app/api?type=venom&color=0:020617,35:0b1628,70:111827,100:00E5FF&height=240&section=header&text=CARL-WILLIAM%20DJEGUEMA&fontSize=46&fontColor=E6F7FF&animation=twinkling&stroke=00E5FF&strokeWidth=1)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Building+The+Great+Corporation;Software+Engineering+Student;Creating+technology+for+human+impact;La+technologie+au+service+de+l'humain)](https://git.io/typing-svg)
+<br>
 
-![Status](https://img.shields.io/badge/Status-Building_TGC-0b0f17?style=for-the-badge&labelColor=000000)
-![Field](https://img.shields.io/badge/Field-Software_Engineering-00E5FF?style=for-the-badge&labelColor=000000)
-![Location](https://img.shields.io/badge/Based_in-Lom%C3%A9%2C_Togo-0b0f17?style=for-the-badge&labelColor=000000)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=780&lines=Student+Engineer+%7C+IAI-Togo;Founder+of+The+Great+Corporation;Building+GreatOS%2C+one+layer+at+a+time;Technology+for+human+impact)](https://git.io/typing-svg)
+
+<br>
+
+![Location](https://img.shields.io/badge/BASE-Lom%C3%A9%2C%20Togo-020617?style=for-the-badge&labelColor=00E5FF&logo=maplibre&logoColor=020617)
+![Status](https://img.shields.io/badge/SYSTEM-BUILDING-020617?style=for-the-badge&labelColor=00E5FF&logo=github&logoColor=020617)
+![Mission](https://img.shields.io/badge/MISSION-Human%20Impact-020617?style=for-the-badge&labelColor=00E5FF&logo=target&logoColor=020617)
 
 </div>
 
+```text
+┌──────────────────────────────────────────────────────────────────────────┐
+│  CURRENT_PROCESS  : Building The Great Corporation                       │
+│  PRIMARY_ROLE     : Software Engineering Student                         │
+│  LOCATION         : Lomé, Togo                                          │
+│  LANGUAGE         : English / Français                                  │
+│  STATUS           : Learning  •  Creating  •  Shipping                    │
+└──────────────────────────────────────────────────────────────────────────┘
+```
+
+## <span style="color:#00E5FF">01</span> — WHOAMI
+
+I am **Carl-William DJEGUEMA**, a software engineering student and founder of **The Great Corporation**. I build technology as an ecosystem: systems that connect intelligence, finance, automation and human needs.
+
+Je suis étudiant en Génie Logiciel à l'IAI-Togo et fondateur de **The Great Corporation**. Je conçois la technologie comme un écosystème reliant l'intelligence, la finance, l'automatisation et les besoins humains.
+
+> **My principle / Mon principe** — build systems that remain useful beyond the moment they are created.
+
+```txt
+human_need  ──►  useful_system  ──►  meaningful_impact
+```
+
+## <span style="color:#00E5FF">02</span> — THE GREAT CORPORATION
+
+```mermaid
+flowchart LR
+    TGC((THE GREAT<br/>CORPORATION)) --> OS[GreatOS]
+    TGC --> AI[Jarvis]
+    TGC --> COOP[CoopLedger]
+    TGC --> CONTROL[PHANTOM]
+    TGC --> DATA[Great Corpus]
+    TGC --> VUNA[Vuna]
+
+    OS --> AI
+    AI --> SYSTEMS[Local intelligence]
+    COOP --> VALUE[Financial transparency]
+    CONTROL --> PLATFORMS[Cross-platform control]
+
+    style TGC fill:#020617,stroke:#00E5FF,stroke-width:3,color:#E6F7FF
+    style OS fill:#0b1628,stroke:#00E5FF,color:#E6F7FF
+    style AI fill:#0b1628,stroke:#00E5FF,color:#E6F7FF
+    style COOP fill:#0b1628,stroke:#00E5FF,color:#E6F7FF
+    style CONTROL fill:#0b1628,stroke:#00E5FF,color:#E6F7FF
+```
+
+| MODULE | ROLE | STATE |
+|:--|:--|:--|
+| **GreatOS** | An intelligent software environment | `IN DEVELOPMENT` |
+| **Jarvis** | A local AI assistant and GreatOS interface | `PRIVATE CORE` |
+| **CoopLedger** | Financial governance for agricultural cooperatives | `AWARDED` |
+| **PHANTOM** | Ultimate virtual controller ecosystem | `EXPERIMENTAL` |
+| **Great Corpus** | Structured knowledge and data environment | `IN DEVELOPMENT` |
+| **Vuna** | Technology focused on creating economic value | `IN DEVELOPMENT` |
+
 ---
 
-## 👋 About me · À propos
+## <span style="color:#00E5FF">03</span> — SELECTED SIGNALS
 
-I'm **Carl-William DJEGUEMA**, a Software Engineering student at **IAI-Togo** and founder of **The Great Corporation (TGC)**, a technology ecosystem focused on human impact.
+### **COOPLEDGER** <sub>`FINTECH × COOPERATIVES × BLOCKCHAIN`</sub>
 
-*Je suis étudiant en Génie Logiciel à l'IAI-Togo et fondateur de The Great Corporation, un écosystème technologique au service de l'impact humain.*
+> A platform concept for more transparent, traceable and accessible financial governance in Togolese agricultural cooperatives.
 
-- 🏗️ I build projects around **GreatOS**, AI assistants, blockchain, and cross-platform tools. · Je développe des projets autour de GreatOS, des assistants IA, de la blockchain et des outils multiplateformes.
-- 🥉 **3rd place, MIABE National Hackathon 2026** with CoopLedger. · **3e place au Hackathon National MIABE 2026** avec CoopLedger.
-- 🎯 Interested in useful technology, intelligent systems, and African tech entrepreneurship. · Intéressé par les technologies utiles, les systèmes intelligents et l'entrepreneuriat tech en Afrique.
-- 🌱 Continuously learning about software development, applied AI, and decentralized technologies. · En apprentissage continu : développement logiciel, IA appliquée et technologies décentralisées.
+**Achievement / Résultat :** 🥉 3rd place — MIABE National Hackathon 2026
 
----
+**Stack:** JavaScript · CSS · HTML · Node.js for local hosting
 
-## 🏗️ Projects · Projets
-
-### 💠 Jarvis — GreatOS
-
-A local AI agent and digital assistant in development, designed as an interface for the GreatOS ecosystem. Only a high-level overview is shared here.
-
-*Agent IA local et assistant numérique en développement, conçu comme une interface de l'écosystème GreatOS. Seules les informations essentielles sont présentées ici.*
-
-**Technologies:** Python, React (one interface), TypeScript, JavaScript, HTML, CSS, and PowerShell.
-
-### 🟢 CoopLedger
-
-A financial governance platform concept for Togolese agricultural cooperatives, with a focus on transparency and traceability. Node.js was used for local hosting.
-
-*Projet de plateforme de gouvernance financière pour les coopératives agricoles togolaises, axé sur la transparence et la traçabilité. Node.js a été utilisé pour l'hébergement local.*
-
-🏆 **3rd place, MIABE National Hackathon 2026 · 3e place au Hackathon National MIABE 2026**
-
-[![Repository](https://img.shields.io/badge/GitHub-CoopLedger-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/carlwilliamdgm/CoopLedger)
-
-### 🎮 PHANTOM
-
-A virtual controller system and cross-platform ecosystem developed within The Great Corporation.
-
-*Système de contrôleur virtuel et écosystème multiplateforme développé au sein de The Great Corporation.*
-
-**Main technologies · Technologies principales:** Kotlin, Python, and PowerShell.
-
-[![Repository](https://img.shields.io/badge/GitHub-PHANTOM-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/The-Great-Corporation/PHANTOM-by-The-Great-Corporation)
-
-### 🧰 More work · Autres projets
-
-- [**Portfolio**](https://github.com/carlwilliamdgm/portfolio) — personal portfolio, built primarily with TypeScript. · Portfolio personnel, principalement réalisé en TypeScript.
-- [**Installation**](https://github.com/carlwilliamdgm/Installation) — installation and automation scripts in PowerShell. · Scripts d'installation et d'automatisation en PowerShell.
-- [**Coopledger**](https://github.com/Coopledger/Coopledger) — related CoopLedger web interface repository, using JavaScript, CSS, and HTML. · Dépôt lié à l'interface web de CoopLedger.
+[![Open CoopLedger](https://img.shields.io/badge/OPEN_PROJECT-CoopLedger-020617?style=for-the-badge&labelColor=00E5FF&logo=github&logoColor=020617)](https://github.com/carlwilliamdgm/CoopLedger)
 
 ---
 
-## 🛠️ Technologies & tools · Technologies et outils
+### **JARVIS** <sub>`LOCAL AI × GREATOS × AUTOMATION`</sub>
 
-These are technologies I've used across my projects. **Node.js** was used for local CoopLedger hosting, and **React** is used in one of Jarvis's interfaces. Tailwind CSS is omitted because I'm not certain I used it.
+Jarvis explores a local approach to digital assistance: direct interaction, automation and an interface inside the GreatOS ecosystem.
 
-*Technologies utilisées dans mes projets. Node.js a servi à l'hébergement local de CoopLedger et React est utilisé dans l'une des interfaces de Jarvis. Tailwind CSS n'est pas inclus, car je ne suis pas certain de l'avoir utilisé.*
+*Jarvis explore une assistance numérique locale : interaction, automatisation et intégration dans l'écosystème GreatOS. Its implementation details remain private / Certains détails restent volontairement privés.*
+
+**Stack:** Python · React · TypeScript · JavaScript · HTML · CSS · PowerShell
+
+![Project Status](https://img.shields.io/badge/CORE-Core%20details%20private-020617?style=for-the-badge&labelColor=7C3AED)
+
+---
+
+### **PHANTOM** <sub>`MOBILE × VIRTUAL CONTROL × EXPERIMENTATION`</sub>
+
+> « The controller you don't hold, the power you command. »
+
+A cross-platform virtual controller ecosystem developed by The Great Corporation.
+
+**Stack:** Kotlin · Python · PowerShell · Batchfile
+
+[![Open PHANTOM](https://img.shields.io/badge/OPEN_PROJECT-PHANTOM-020617?style=for-the-badge&labelColor=00E5FF&logo=github&logoColor=020617)](https://github.com/The-Great-Corporation/PHANTOM-by-The-Great-Corporation)
+
+---
+
+## <span style="color:#00E5FF">04</span> — MORE FROM THE LAB
+
+| REPOSITORY | PURPOSE / OBJET | COMPOSITION |
+|:--|:--|:--|
+| [**Portfolio**](https://github.com/carlwilliamdgm/portfolio) | Personal profile and project showcase · Présentation professionnelle | `TS 94.8%` |
+| [**Installation**](https://github.com/carlwilliamdgm/Installation) | Setup and environment automation · Installation et automatisation | `PS 100%` |
+| [**Coopledger**](https://github.com/Coopledger/Coopledger) | Related financial-governance implementation | `JS 58.6% · CSS 21% · HTML 20.4%` |
+
+---
+
+## <span style="color:#00E5FF">05</span> — TOOLCHAIN
 
 <div align="center">
 
@@ -75,39 +126,56 @@ These are technologies I've used across my projects. **Node.js** was used for lo
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330)
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
+```text
+SYSTEM_INTELLIGENCE  [████████████░░░░░░░░]  EXPANDING
+LOCAL_AUTOMATION     [██████████░░░░░░░░░░]  ACTIVE
+COOPERATIVE_FINANCE  [█████████░░░░░░░░░░░]  EVOLVING
+CROSS_PLATFORM       [███████░░░░░░░░░░░░░]  EXPERIMENTING
+```
+
 ---
 
-## 📊 GitHub statistics · Statistiques GitHub
+## <span style="color:#00E5FF">06</span> — LIVE ACTIVITY
 
 <div align="center">
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=carlwilliamdgm&show_icons=true&theme=dark&hide_border=true&bg_color=0b0f17&title_color=00E5FF&icon_color=00E5FF&text_color=94a3b8)
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=carlwilliamdgm&layout=compact&theme=dark&hide_border=true&bg_color=0b0f17&title_color=00E5FF&text_color=94a3b8)
+<img src="https://github-readme-stats.vercel.app/api?username=carlwilliamdgm&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=00E5FF&text_color=94A3B8" width="49%" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlwilliamdgm&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=94A3B8" width="49%" alt="Most used languages" />
 
-![Contribution streak](https://github-readme-streak-stats.herokuapp.com/?user=carlwilliamdgm&theme=dark&hide_border=true&background=0b0f17&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=carlwilliamdgm&theme=transparent&hide_border=true&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=94A3B8&dates=94A3B8" alt="Contribution streak" />
 
 </div>
 
 ---
 
-## 🌐 Find me · Me retrouver
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://carlwilliamdgm.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carl-william-djeguema-6132a1380)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/CarlDjeguema)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:carlwilliamdgm@gmail.com)
+## <span style="color:#00E5FF">07</span> — OPEN CHANNEL
 
 <div align="center">
 
-*Building the future, one commit at a time. · Construire l'avenir, un commit à la fois.*
+[![Portfolio](https://img.shields.io/badge/Portfolio-ENTER-020617?style=for-the-badge&labelColor=00E5FF&logo=googlechrome&logoColor=020617)](https://carlwilliamdgm.github.io/portfolio/) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-020617?style=for-the-badge&labelColor=0A66C2&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carl-william-djeguema-6132a1380)
+[![X](https://img.shields.io/badge/X-FOLLOW-020617?style=for-the-badge&labelColor=111827&logo=x&logoColor=white)](https://x.com/CarlDjeguema)
+[![Email](https://img.shields.io/badge/Email-SIGNAL-020617?style=for-the-badge&labelColor=D14836&logo=gmail&logoColor=white)](mailto:carlwilliamdgm@gmail.com)
+
+</div>
+
+```text
+[ PROCESS COMPLETE ]  Keep building.  Un commit à la fois.
+```
+
+<div align="center">
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:0b1628,100:020617&height=130&section=footer)
 
 </div>
